@@ -1,0 +1,1306 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Café IA | La cápsula perfecta para ti</title>
+  <meta name="description" content="Suscripción mensual de cápsulas de café mexicano personalizado con Inteligencia Artificial. Querétaro y Bajío.">
+  <!-- Desactivar favicon heredado / logo provisional en la pestaña del navegador -->
+  <link rel="icon" href="data:,">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Top Announcement Bar -->
+  <aside class="announcement-bar" aria-label="Aviso de cobertura">
+    <div class="container announcement-inner">
+      <span>🚀 Lanzamiento piloto en <strong>Santiago de Querétaro</strong> & Bajío | Café fresco tostado hace menos de 30 días</span>
+      <a href="#planes" class="announcement-link">Ver Planes desde $220/mes</a>
+    </div>
+  </aside>
+
+  <!-- Navbar -->
+  <header class="site-header" id="header">
+    <div class="container header-inner">
+      <a href="#hero" class="brand-logo">
+        <div class="logo-text">
+          <span class="logo-title">CAFÉ <span class="accent-ai">IA</span></span>
+          <span class="logo-tagline">La cápsula perfecta para ti</span>
+        </div>
+      </a>
+
+      <nav class="main-nav" id="mainNav">
+        <a href="#como-funciona" class="nav-link">¿Cómo funciona?</a>
+        <a href="#huella-quiz" class="nav-link" onclick="handleMasterFlowNavigation(event)">Huella Sensorial</a>
+        <a href="#planes" class="nav-link">Planes</a>
+        <a href="#simulador-ia" class="nav-link">Calificar & IA</a>
+        <a href="#encuesta-campo" class="nav-link nav-badge-link">Encuesta Estudio <span class="badge-pill">Anexo B</span></a>
+        <a href="#filosofia" class="nav-link">Filosofía</a>
+      </nav>
+
+      <div class="header-actions">
+        <div id="userProfileArea" class="user-profile-area hidden">
+          <div class="user-avatar" id="navAvatar">U</div>
+          <span class="user-greeting" id="navUserGreeting">Hola, Usuario</span>
+          <button class="btn-logout" id="btnLogout" title="Cerrar sesión">Salir</button>
+        </div>
+        <button class="btn btn-outline" id="btnLoginModal">Iniciar Sesión</button>
+        <a href="#huella-quiz" class="btn btn-primary glow-effect" onclick="handleMasterFlowNavigation(event)">Crear mi Perfil</a>
+        <button class="mobile-toggle" id="mobileToggle" aria-label="Abrir menú">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <main>
+    <section class="hero-section" id="hero">
+      <div class="hero-bg-glow"></div>
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="pill-tag">
+            <span class="pulse-dot"></span> Inteligencia Artificial Sensorial aplicada al Café
+          </div>
+          <h1 class="hero-title">
+            Tu café ideal no se adivina, <br>
+            <span class="text-gradient">se aprende sorbo a sorbo.</span>
+          </h1>
+          <p class="hero-description">
+            Olvídate de comprar cajas al azar y tirar cápsulas que no te gustaron. 
+            <strong>Café IA</strong> analiza tu paladar, predice tu café perfecto y adapta tu caja mensual de cápsulas compatibles con granos mexicanos de especialidad.
+          </p>
+          <div class="hero-cta-group">
+            <a href="#huella-quiz" class="btn btn-primary btn-lg glow-effect" onclick="handleMasterFlowNavigation(event)">
+              Descubrir mi Cápsula Ideal <span class="arrow-icon">→</span>
+            </a>
+            <a href="#planes" class="btn btn-secondary btn-lg">
+              Explorar Suscripciones
+            </a>
+          </div>
+          <div class="hero-trust-metrics">
+            <div class="trust-item">
+              <span class="trust-number">100%</span>
+              <span class="trust-label">Café de especialidad mexicano (Veracruz, Chiapas, Oaxaca)</span>
+            </div>
+            <div class="trust-item">
+              <span class="trust-number">&lt; 30d</span>
+              <span class="trust-label">Garantía de tostado reciente y frescura óptima</span>
+            </div>
+            <div class="trust-item">
+              <span class="trust-number">95%+</span>
+              <span class="trust-label">Precisión en recomendación tras tu 2ª caja</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="capsule-card-hero">
+            <div class="capsule-visual-display">
+              <div class="capsule-3d">
+                <div class="capsule-top"></div>
+                <div class="capsule-body">
+                  <span class="ai-chip-badge">AI MATCH 98%</span>
+                </div>
+              </div>
+              <div class="capsule-details">
+                <span class="capsule-origin">Pluma Hidalgo, Oaxaca • Tueste Medio</span>
+                <h3 class="capsule-name">Aura Chocolatada & Avellana</h3>
+                <div class="flavor-meter">
+                  <div class="meter-bar"><span class="meter-fill" style="width: 85%;"></span></div>
+                  <div class="meter-labels"><span>Intensidad: 8/10</span><span>Cuerpo Redondo</span></div>
+                </div>
+                <div class="tags-row">
+                  <span class="tag">Compatible Nespresso</span>
+                  <span class="tag">Aluminio Reciclable</span>
+                  <span class="tag">Sin Acidez Molesta</span>
+                </div>
+              </div>
+            </div>
+            <div class="ai-floating-feedback">
+              <div class="ai-avatar">🧠</div>
+              <div class="ai-speech">
+                <em>"Detecté que disfrutas cafés matutinos con notas a cacao amargo y baja acidez. He formulado tu caja #1."</em>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ¿Cómo Funciona? / El Ciclo de Aprendizaje -->
+    <section class="section-padding bg-surface" id="como-funciona">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-tag">EL CICLO INNOVADOR</span>
+          <h2 class="section-title">El fin del ensayo y error en tu cafetera</h2>
+          <p class="section-subtitle">
+            A diferencia de los clubes tradicionales donde te envían lo que tienen en bodega, Café IA aplica el ciclo continuo: 
+            <strong>Descubrir → Probar → Calificar → Aprender → Recomendar → Repetir</strong>.
+          </p>
+        </div>
+
+        <div class="steps-grid">
+          <div class="step-card">
+            <div class="step-number">01</div>
+            <div class="step-icon">🎯</div>
+            <h3>Crea tu Huella Sensorial</h3>
+            <p>Respondes un test guiado de calibración barista sobre tu ritual de extracción, tolerancia al amargor, notas mexicanas y preferencias de taza.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-number">02</div>
+            <div class="step-icon">📦</div>
+            <h3>Recibe tu Caja a Domicilio</h3>
+            <p>Empacamos en Querétaro una selección calibrada para ti con café fresco tostado hace menos de un mes.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-number">03</div>
+            <div class="step-icon">⭐</div>
+            <h3>Califica cada Variedad</h3>
+            <p>Con un clic en la web o WhatsApp nos dices si te fascinó o qué matiz prefieres ajustar en la siguiente entrega.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-number">04</div>
+            <div class="step-icon">🧬</div>
+            <h3>La IA se Perfecciona</h3>
+            <p>El algoritmo pondera tus respuestas y en tu próxima caja mensual la afinación sensorial supera el 95% de satisfacción.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- QUIZ INTERACTIVO: HUELLA CAFETERA IA (Motor Sensorial Avanzado - Cápsula Perfecta) -->
+    <section class="section-padding" id="huella-quiz">
+      <div class="container">
+        <div class="quiz-container">
+
+          <!-- Barra de Flujo Centralizado (1. Iniciar Sesión -> 2. Encuesta de Estudio -> 3. Cápsula Perfecta) -->
+          <div class="master-journey-bar">
+            <div class="journey-node active" id="jNodeAuth">
+              <div class="j-icon">1</div>
+              <div class="j-text">
+                <span class="j-title">Iniciar Sesión</span>
+                <span class="j-status" id="jStatusAuth">Paso 1 Obligatorio</span>
+              </div>
+            </div>
+            <div class="j-line"></div>
+            <div class="journey-node" id="jNodeSurvey">
+              <div class="j-icon">2</div>
+              <div class="j-text">
+                <span class="j-title">Encuesta de Estudio</span>
+                <span class="j-status" id="jStatusSurvey">Bloqueado</span>
+              </div>
+            </div>
+            <div class="j-line"></div>
+            <div class="journey-node" id="jNodeQuiz">
+              <div class="j-icon">3</div>
+              <div class="j-text">
+                <span class="j-title">Calibrar Cápsula</span>
+                <span class="j-status" id="jStatusQuiz">Bloqueado</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- BLOQUEO 1: Requiere Iniciar Sesión -->
+          <div id="quizAuthGate" class="flow-gate-card">
+            <div class="gate-icon">🔒</div>
+            <h3>Paso 1: Inicia Sesión para Comenzar</h3>
+            <p>Para construir tu cápsula perfecta, primero es obligatorio ingresar a tu cuenta. Esto valida tu identidad en nuestro estudio de mercado y permite almacenar tu fórmula organoléptica.</p>
+            <div class="gate-actions">
+              <button class="btn btn-primary btn-lg glow-effect" onclick="openLoginModal()">
+                Iniciar Sesión / Registrarme
+              </button>
+            </div>
+            <p class="gate-note">¿Aún no tienes cuenta? El registro toma menos de 30 segundos.</p>
+          </div>
+
+          <!-- BLOQUEO 2: Requiere Completar la Encuesta de Estudio Previa -->
+          <div id="quizSurveyGate" class="flow-gate-card hidden">
+            <div class="gate-icon">📝</div>
+            <h3>Paso 2: Completa la Encuesta de Estudio</h3>
+            <p>¡Hola, <strong class="gate-user-name">Usuario</strong>! Tu sesión está activa. Para poder calibrar tu cápsula perfecta, primero debes responder la encuesta oficial de estudio de mercado (Anexo B - 14 preguntas).</p>
+            <div class="gate-actions">
+              <a href="#encuesta-campo" class="btn btn-primary btn-lg glow-effect">
+                Llenar Encuesta de Estudio Ahora →
+              </a>
+            </div>
+            <p class="gate-note">Al guardar tu encuesta, el sistema desbloqueará de inmediato el motor de calibración barista.</p>
+          </div>
+
+          <!-- CONTENIDO DESBLOQUEADO: Motor Barista de la Cápsula Perfecta -->
+          <div id="quizFormWrapper" class="hidden">
+            <div class="quiz-header">
+              <span class="quiz-badge">PROTOTIPO 1 • MOTOR SENSORIAL DE CALIBRACIÓN AVANZADA</span>
+              <h2>Test de Huella Cafetera & Cápsula Perfecta</h2>
+              <p>Configura tus parámetros organolépticos, hábitos de preparación y tolerancias. Nuestro algoritmo barista calibrará la fórmula exacta de tu cápsula ideal.</p>
+              <div class="quiz-progress-bar">
+                <div class="quiz-progress-fill" id="quizProgress" style="width: 12%;"></div>
+              </div>
+              <div class="quiz-steps-indicators" id="stepIndicators">
+                <span class="step-dot active" title="Paso 1: Sistema & Material">1</span>
+                <span class="step-dot" title="Paso 2: Ritual & Estilo">2</span>
+                <span class="step-dot" title="Paso 3: Intensidad & Tueste">3</span>
+                <span class="step-dot" title="Paso 4: Acidez & Beneficio">4</span>
+                <span class="step-dot" title="Paso 5: Notas & Anti-Rechazo">5</span>
+                <span class="step-dot" title="Paso 6: Crema & Cafeína">6</span>
+                <span class="step-dot" title="Paso 7: Rutina & Entrega">7</span>
+                <span class="step-dot" title="Paso 8: Cápsula Perfecta">★</span>
+              </div>
+            </div>
+
+          <!-- Step 1: Sistema de cafetera y compatibilidad -->
+          <div class="quiz-step-panel active" id="quizStep1">
+            <h3 class="step-title">1. Sistema de cafetera y material de tu cápsula</h3>
+            
+            <div class="sub-question-group">
+              <p class="question-label">¿Qué sistema de cafetera tienes en casa o trabajo?</p>
+              <div class="options-grid">
+                <label class="quiz-card-option">
+                  <input type="radio" name="machine_type" value="nespresso" checked>
+                  <div class="card-option-body">
+                    <span class="opt-icon">☕</span>
+                    <span class="opt-name">Nespresso® Original o compatible</span>
+                    <span class="opt-desc">Cápsula estándar cónica (Essenza, Pixie, Inissia, Citiz, Lattissima, etc.)</span>
+                  </div>
+                </label>
+                <label class="quiz-card-option">
+                  <input type="radio" name="machine_type" value="dolce_gusto">
+                  <div class="card-option-body">
+                    <span class="opt-icon">🥤</span>
+                    <span class="opt-name">Nescafé® Dolce Gusto®</span>
+                    <span class="opt-desc">Cápsula ancha (en validación regional para fase 2)</span>
+                  </div>
+                </label>
+                <label class="quiz-card-option">
+                  <input type="radio" name="machine_type" value="pensando_comprar">
+                  <div class="card-option-body">
+                    <span class="opt-icon">✨</span>
+                    <span class="opt-name">Aún no tengo, planeo adquirir una</span>
+                    <span class="opt-desc">Te asesoramos con los mejores equipos compatibles para café de especialidad</span>
+                  </div>
+                </label>
+              </div>
+            </div>
+
+            <div class="sub-question-group">
+              <p class="question-label">¿Qué material de cápsula prefieres para tu café?</p>
+              <span class="sub-label-helper">Ambas opciones son sostenibles y selladas con gas inerte para garantizar frescura absoluta.</span>
+              <div class="options-pills" id="capsuleMaterialGroup">
+                <button type="button" class="pill-btn active" data-val="aluminio">🛡️ Aluminio Barista 100% Reciclable (Máxima retención de aromas y crema a 19 bares)</button>
+                <button type="button" class="pill-btn" data-val="compostable">🌿 100% Bio-compostable Vegetal (OK Compost Home, degrada en 180 días, 0% aluminio)</button>
+                <button type="button" class="pill-btn" data-val="reutilizable">♻️ Dosis para Cápsula Reutilizable de Acero (Sobres herméticos al vacío calibrados al gramo)</button>
+              </div>
+            </div>
+
+            <div class="quiz-footer-actions">
+              <span></span>
+              <button class="btn btn-primary" onclick="nextQuizStep(2)">Siguiente: Ritual & Extracción →</button>
+            </div>
+          </div>
+
+          <!-- Step 2: Ritual de Extracción, Tamaño & Endulzante -->
+          <div class="quiz-step-panel" id="quizStep2">
+            <h3 class="step-title">2. Tu ritual de taza, volumen y acompañamiento</h3>
+            
+            <div class="sub-question-group">
+              <p class="question-label">Longitud y volumen de extracción preferido:</p>
+              <span class="sub-label-helper">Calibramos la molienda micrométrica del grano para el caudal de agua ideal:</span>
+              <div class="options-pills" id="drinkLengthGroup">
+                <button type="button" class="pill-btn" data-val="ristretto">☕ Ristretto concentrado (25 ml - potente, dulce y crema espesa)</button>
+                <button type="button" class="pill-btn active" data-val="espresso">☕ Espresso clásico (40 ml - balance perfecto entre acidez, cuerpo y notas)</button>
+                <button type="button" class="pill-btn" data-val="lungo">🍵 Lungo / Café largo (110 ml - infusión prolongada sin notas amargas)</button>
+                <button type="button" class="pill-btn" data-val="americano">🥛 Americano suave (150-200 ml - agua caliente + espresso)</button>
+              </div>
+            </div>
+
+            <div class="sub-question-group">
+              <p class="question-label">¿Cómo sueles beberlo habitualmente?</p>
+              <div class="options-pills" id="coffeeStyleGroup">
+                <button type="button" class="pill-btn active" data-val="solo">🖤 Solo / Espresso negro puro (requiere notas limpias y sin astringencia)</button>
+                <button type="button" class="pill-btn" data-val="con_leche">🥛 Con leche de vaca (Capuccino, Latte, Flat White - requiere cuerpo denso)</button>
+                <button type="button" class="pill-btn" data-val="vegetal">🌱 Con bebida vegetal (Avena, Almendra, Coco, Soya - notas chocolatadas)</button>
+                <button type="button" class="pill-btn" data-val="frio">🧊 En las rocas / Café Frío / Iced Latte (requiere densidad para no diluirse)</button>
+              </div>
+            </div>
+
+            <div class="sub-question-group">
+              <p class="question-label">¿Sueles endulzar tu café?</p>
+              <div class="options-pills" id="sweetenerGroup">
+                <button type="button" class="pill-btn active" data-val="sin_azucar">Sin endulzar (100% sabor natural del grano de especialidad)</button>
+                <button type="button" class="pill-btn" data-val="mascabado">Azúcar estándar o mascabado / piloncillo</button>
+                <button type="button" class="pill-btn" data-val="miel">Miel de abeja o jarabe de agave artesanal</button>
+                <button type="button" class="pill-btn" data-val="edulcorante">Edulcorante sin calorías (Fruto del monje / Stevia)</button>
+              </div>
+            </div>
+
+            <div class="quiz-footer-actions">
+              <button class="btn btn-secondary" onclick="nextQuizStep(1)">← Atrás</button>
+              <button class="btn btn-primary" onclick="nextQuizStep(3)">Siguiente: Intensidad & Tueste →</button>
+            </div>
+          </div>
+
+          <!-- Step 3: Intensidad, Tueste y Amargor -->
+          <div class="quiz-step-panel" id="quizStep3">
+            <h3 class="step-title">3. Intensidad sensorial, grado de tueste y amargor</h3>
+            
+            <div class="range-slider-wrapper">
+              <div class="slider-header">
+                <span>Intensidad sensorial seleccionada:</span>
+                <span class="slider-value-badge" id="intensityValueDisplay">7 - Intenso & Equilibrado</span>
+              </div>
+              <input type="range" id="intensitySlider" min="1" max="10" value="7" class="custom-slider" oninput="updateIntensityDisplay(this.value)">
+              <div class="slider-marks">
+                <span>1 (Muy Suave / Floral)</span>
+                <span>5 (Medio / Balanceado)</span>
+                <span>10 (Muy Fuerte / Tostado Oscuro)</span>
+              </div>
+            </div>
+
+            <div class="sub-question-group">
+              <p class="question-label">Grado de tueste artesanal que más disfrutas:</p>
+              <div class="options-pills" id="roastLevelGroup">
+                <button type="button" class="pill-btn" data-val="claro">Tueste Claro (Light Cinnamon - resalta acidez viva y notas florales de origen)</button>
+                <button type="button" class="pill-btn active" data-val="medio">Tueste Medio (Medium City - equilibrio maestro entre dulzura y cuerpo)</button>
+                <button type="button" class="pill-btn" data-val="oscuro">Tueste Oscuro / Italiano (Dark Roast - cuerpo pesado, cacao amargo y crema espesa)</button>
+              </div>
+            </div>
+
+            <div class="sub-question-group">
+              <p class="question-label">Nivel de amargor deseado / tolerado:</p>
+              <div class="options-pills" id="bitternessGroup">
+                <button type="button" class="pill-btn" data-val="bajo">Cero a muy bajo (café suave, terso, sedoso y dulce)</button>
+                <button type="button" class="pill-btn active" data-val="medio">Amargor elegante y balanceado (como morder cacao puro al 70%, redondo)</button>
+                <button type="button" class="pill-btn" data-val="intenso">Amargor tostado pronunciado (estilo espresso napolitano tradicional)</button>
+              </div>
+            </div>
+
+            <div class="quiz-footer-actions">
+              <button class="btn btn-secondary" onclick="nextQuizStep(2)">← Atrás</button>
+              <button class="btn btn-primary" onclick="nextQuizStep(4)">Siguiente: Acidez & Finca →</button>
+            </div>
+          </div>
+
+          <!-- Step 4: Acidez y Método de Beneficio en Finca -->
+          <div class="quiz-step-panel" id="quizStep4">
+            <h3 class="step-title">4. Acidez organoléptica y método de beneficio en finca</h3>
+            
+            <div class="sub-question-group">
+              <p class="question-label">Preferencia de acidez sensorial en lengua:</p>
+              <span class="sub-label-helper">En café de especialidad la acidez aporta brillo, vivacidad y complejidad frutal:</span>
+              <div class="options-pills" id="acidityGroup">
+                <button type="button" class="pill-btn" data-val="baja">Baja (sensación suave, chocolatada, sin sensaciones punzantes o agrias)</button>
+                <button type="button" class="pill-btn active" data-val="media">Media brillante (equilibrada, viva, chispeante como manzana dulce)</button>
+                <button type="button" class="pill-btn" data-val="alta">Alta compleja (vibrante, cítrica y frutal, típica de granos Geisha de altura)</button>
+              </div>
+            </div>
+
+            <div class="sub-question-group">
+              <p class="question-label">Método de beneficio / procesamiento del grano en la finca:</p>
+              <span class="sub-label-helper">Determina cómo se seca y procesa la cereza de café recién cosechada:</span>
+              <div class="options-pills" id="processingGroup">
+                <button type="button" class="pill-btn" data-val="lavado">💧 Lavado Tradicional (Taza limpia, cristalina, alta definición de notas florales y cítricas - Oaxaca)</button>
+                <button type="button" class="pill-btn" data-val="natural">☀️ Natural en cereza (Explosión de dulzura frutal, cuerpo vinoso y licoroso - Chiapas)</button>
+                <button type="button" class="pill-btn" data-val="honey">🍯 Honey / Enmelado (Dulzura melosa, notas a caramelo y nuez, cuerpo sedoso - Veracruz)</button>
+                <button type="button" class="pill-btn active" data-val="ia_blend">🤖 Calibración Maestra por IA (El algoritmo optimiza el blend de procesos para tu paladar)</button>
+              </div>
+            </div>
+
+            <div class="quiz-footer-actions">
+              <button class="btn btn-secondary" onclick="nextQuizStep(3)">← Atrás</button>
+              <button class="btn btn-primary" onclick="nextQuizStep(5)">Siguiente: Notas & Filtro Anti-Rechazo →</button>
+            </div>
+          </div>
+
+          <!-- Step 5: Notas Aromáticas y Filtro Anti-Rechazo -->
+          <div class="quiz-step-panel" id="quizStep5">
+            <h3 class="step-title">5. Descriptores aromáticos y Filtro "Anti-Rechazo"</h3>
+            <p class="sub-info">Selecciona hasta 4 notas sensoriales que más te atraen (procedentes de microlotes mexicanos):</p>
+            
+            <div class="notes-chip-grid" id="flavorNotesGrid">
+              <button type="button" class="note-chip selected" data-note="chocolate">🍫 Chocolate amargo / Cacao de Soconusco</button>
+              <button type="button" class="note-chip selected" data-note="caramelo">🍮 Caramelo / Piloncillo artesanal</button>
+              <button type="button" class="note-chip" data-note="avellana">🌰 Nuez pecana & Avellana tostada</button>
+              <button type="button" class="note-chip" data-note="frutos_rojos">🍓 Frutos rojos / Cereza silvestre</button>
+              <button type="button" class="note-chip" data-note="citricos">🍋 Flor de azahar & Cítricos confitados</button>
+              <button type="button" class="note-chip" data-note="especias">🪵 Canela en rama & Vainilla de Papantla</button>
+              <button type="button" class="note-chip" data-note="miel">🍯 Miel de abeja melipona</button>
+              <button type="button" class="note-chip" data-note="frutos_secos">🥜 Almendra & Dátil deshidratado</button>
+              <button type="button" class="note-chip" data-note="tropical">🥭 Frutas tropicales (Mango & Maracuyá)</button>
+              <button type="button" class="note-chip" data-note="cardamomo">🌿 Cardamomo & Especias dulces</button>
+            </div>
+
+            <div class="sub-question-group">
+              <p class="question-label">¿Qué notas o sensaciones prefieres EVITAR en tu cápsula? (Filtro Anti-Rechazo IA):</p>
+              <span class="sub-label-helper">Evitamos los perfiles que no toleras para garantizar que nunca tires una cápsula:</span>
+              <div class="options-pills" id="avoidNotesGroup">
+                <button type="button" class="pill-btn note-chip-avoid active" data-val="ninguna">🟢 Ninguna, me gusta experimentar de todo</button>
+                <button type="button" class="pill-btn note-chip-avoid" data-val="acidez_agria">🚫 Acidez punzante o notas agrias</button>
+                <button type="button" class="pill-btn note-chip-avoid" data-val="amargo_quemado">🚫 Amargor excesivo o regusto a quemado / ceniza</button>
+                <button type="button" class="pill-btn note-chip-avoid" data-val="acuoso">🚫 Café con cuerpo aguado o débil</button>
+                <button type="button" class="pill-btn note-chip-avoid" data-val="floral_tenue">🚫 Notas florales demasiado tenues o perfumadas</button>
+              </div>
+            </div>
+
+            <div class="quiz-footer-actions">
+              <button class="btn btn-secondary" onclick="nextQuizStep(4)">← Atrás</button>
+              <button class="btn btn-primary" onclick="nextQuizStep(6)">Siguiente: Crema & Cafeína →</button>
+            </div>
+          </div>
+
+          <!-- Step 6: Cuerpo, Textura de Crema & Cafeína -->
+          <div class="quiz-step-panel" id="quizStep6">
+            <h3 class="step-title">6. Sensación en boca, textura de crema y nivel de cafeína</h3>
+            
+            <div class="sub-question-group">
+              <p class="question-label">Cuerpo y textura de crema que prefieres en el paladar:</p>
+              <div class="options-pills" id="bodyLevelGroup">
+                <button type="button" class="pill-btn" data-val="ligero">Ligero y sedoso (fácil de tomar, sensación de té gourmet de alta gama)</button>
+                <button type="button" class="pill-btn active" data-val="medio">Medio y aterciopelado (cuerpo clásico de buen espresso equilibrado)</button>
+                <button type="button" class="pill-btn" data-val="denso">Denso, cremoso y viscoso (capa gruesa de crema avellanada, persistente)</button>
+              </div>
+            </div>
+
+            <div class="sub-question-group">
+              <p class="question-label">Tolerancia y preferencia de cafeína:</p>
+              <div class="options-pills" id="caffeineGroup">
+                <button type="button" class="pill-btn active" data-val="regular">⚡ Cafeína regular 100% Arábica de altura (energía limpia y balanceada)</button>
+                <button type="button" class="pill-btn" data-val="extra">🔥 Extra Boost matutino (blend estimulante de alta concentración)</button>
+                <button type="button" class="pill-btn" data-val="descafeinado">💧 Descafeinado Mountain Water (proceso 100% al agua pura sin químicos)</button>
+                <button type="button" class="pill-btn" data-val="mixto">🌓 Caja Bicolor Día & Noche (50% con cafeína para la mañana + 50% descafeinadas para la tarde)</button>
+              </div>
+            </div>
+
+            <div class="quiz-footer-actions">
+              <button class="btn btn-secondary" onclick="nextQuizStep(5)">← Atrás</button>
+              <button class="btn btn-primary" onclick="nextQuizStep(7)">Siguiente: Rutina & Entrega →</button>
+            </div>
+          </div>
+
+          <!-- Step 7: Rutina, Frecuencia y Ubicación de entrega -->
+          <div class="quiz-step-panel" id="quizStep7">
+            <h3 class="step-title">7. Tu rutina cafetera, consumo y zona de entrega</h3>
+            
+            <div class="sub-question-group">
+              <p class="question-label">¿Cuántas tazas consumes habitualmente?</p>
+              <div class="options-pills" id="cupsPerDayGroup">
+                <button type="button" class="pill-btn active" data-val="1_taza">1 taza al día (ritual personal pausado)</button>
+                <button type="button" class="pill-btn" data-val="2_3_tazas">2 a 3 tazas al día (consumidor habitual activo)</button>
+                <button type="button" class="pill-btn" data-val="4_mas">4 o más tazas al día (hogar u oficina de alta demanda)</button>
+                <button type="button" class="pill-btn" data-val="ocasional">Solo fines de semana o momentos especiales</button>
+              </div>
+            </div>
+
+            <div class="form-row-2">
+              <div class="form-group">
+                <label for="consumptionTime">¿En qué momento disfrutas más tu café?</label>
+                <select id="consumptionTime" class="form-control">
+                  <option value="manana">Por la mañana (para despertar con energía y concentración)</option>
+                  <option value="media_manana">A media mañana (durante trabajo y estudio productivo)</option>
+                  <option value="tarde">A media tarde (para acompañar una pausa o merienda)</option>
+                  <option value="sobremesa">Exclusivamente después de comer / sobremesa digestiva</option>
+                  <option value="todo_el_dia">A lo largo de todo el día</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="userCity">Municipio o Zona de entrega en Querétaro:</label>
+                <select id="userCity" class="form-control">
+                  <option value="queretaro_centro">Santiago de Querétaro (Centro / Álamos / Cimatario / Jurica)</option>
+                  <option value="juriquilla">Querétaro Norte (Juriquilla / Santa Rosa Jáuregui)</option>
+                  <option value="marques">El Marqués (Zibatá / Zakia / Ciudad Maderas)</option>
+                  <option value="corregidora">Corregidora (El Pueblito / Candiles / Tejeda)</option>
+                  <option value="san_juan">San Juan del Río</option>
+                  <option value="bajio_otro">Celaya / León / Irapuato (Corredor Bajío)</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="quiz-footer-actions">
+              <button class="btn btn-secondary" onclick="nextQuizStep(6)">← Atrás</button>
+              <button class="btn btn-primary glow-effect" onclick="runRecommendationEngine()">⚡ Calibrar mi Cápsula Perfecta con IA</button>
+            </div>
+          </div>
+
+          <!-- Step 8: RESULTADO DEL ALGORITMO IA (Fórmula de la Cápsula Perfecta) -->
+          <div class="quiz-step-panel" id="quizStep8">
+            <div class="ai-result-card">
+              <div class="ai-result-header">
+                <div class="match-badge">Match Algorítmico: <strong id="matchPercent">98.8%</strong></div>
+                <h3 id="profileArchetypeTitle">Arquetipo: "Maestro del Espresso Equilibrado"</h3>
+                <p id="profileArchetypeDesc">Tu paladar busca cuerpo pleno con balance de notas cacao y frutos secos, sin acidez punzante.</p>
+              </div>
+
+              <!-- Ficha Técnica Barista de la Cápsula Perfecta -->
+              <div class="barista-spec-panel">
+                <h4>🔬 Ficha Técnica Barista de tu Cápsula Calibrada</h4>
+                <div class="spec-grid">
+                  <div class="spec-item">
+                    <span class="spec-item-label">Origen & Mezcla de Granos</span>
+                    <div class="spec-item-val" id="specOrigin">65% Coatepec Lavado + 35% Huatusco Honey</div>
+                  </div>
+                  <div class="spec-item">
+                    <span class="spec-item-label">Molienda & Dosis de Cápsula</span>
+                    <div class="spec-item-val" id="specGrind">5.7g • Molienda Micrométrica Fina (240µ)</div>
+                  </div>
+                  <div class="spec-item">
+                    <span class="spec-item-label">Curva de Tueste Artesanal</span>
+                    <div class="spec-item-val" id="specRoast">Tueste Medio Full City (14 min)</div>
+                  </div>
+                  <div class="spec-item">
+                    <span class="spec-item-label">Cuerpo de Cápsula</span>
+                    <div class="spec-item-val" id="specMaterial">Aluminio Barista 100% Reciclable</div>
+                  </div>
+                  <div class="spec-item">
+                    <span class="spec-item-label">Extracción Recomendada</span>
+                    <div class="spec-item-val" id="specExtraction">Espresso 35-40 ml • Temperatura 92°C</div>
+                  </div>
+                  <div class="spec-item">
+                    <span class="spec-item-label">Maridaje Sugerido</span>
+                    <div class="spec-item-val" id="specPairing">Pan de masa madre, frutos secos o chocolate oscuro</div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="ai-box-preview-grid" style="margin-top: 24px;">
+                <div class="box-visual-col">
+                  <h4>Tu Primera Caja Piloto (10 cápsulas calibradas)</h4>
+                  <div class="capsules-rack" id="capsulesRack">
+                    <!-- Dinámico generado por JS -->
+                  </div>
+                  <div class="box-summary-meta" id="boxSummaryMeta">
+                    <span>🕒 Tostado estimado: hace 10 días (Microlotes frescos)</span>
+                    <span>🌿 Origen: Coatepec, Veracruz & Pluma Hidalgo, Oaxaca</span>
+                    <span>📦 Empaque: Sellado hermético con barrera de nitrógeno</span>
+                  </div>
+                </div>
+
+                <div class="radar-col">
+                  <h4>Balance Organoléptico Calculado</h4>
+                  <div class="sensory-bars">
+                    <div class="bar-item">
+                      <div class="bar-header"><span>Intensidad</span><strong id="barValIntensity">7/10</strong></div>
+                      <div class="bar-track"><div class="bar-fill" id="barFillIntensity" style="width: 70%;"></div></div>
+                    </div>
+                    <div class="bar-item">
+                      <div class="bar-header"><span>Cuerpo & Textura</span><strong id="barValBody">8.5/10</strong></div>
+                      <div class="bar-track"><div class="bar-fill" id="barFillBody" style="width: 85%;"></div></div>
+                    </div>
+                    <div class="bar-item">
+                      <div class="bar-header"><span>Acidez Frutal</span><strong id="barValAcidity">5/10</strong></div>
+                      <div class="bar-track"><div class="bar-fill" id="barFillAcidity" style="width: 50%;"></div></div>
+                    </div>
+                    <div class="bar-item">
+                      <div class="bar-header"><span>Dulzura Residual</span><strong id="barValSweetness">8/10</strong></div>
+                      <div class="bar-track"><div class="bar-fill" id="barFillSweetness" style="width: 80%;"></div></div>
+                    </div>
+                    <div class="bar-item">
+                      <div class="bar-header"><span>Crema & Persistencia</span><strong id="barValCrema">8.8/10</strong></div>
+                      <div class="bar-track"><div class="bar-fill" id="barFillCrema" style="width: 88%;"></div></div>
+                    </div>
+                  </div>
+
+                  <div class="ai-box-action">
+                    <button class="btn btn-primary btn-block glow-effect" onclick="openCheckoutModal('descubre', 'Caja Calibrada por IA (10 cápsulas)')">
+                      Recibir esta caja con Plan Descubre ($220)
+                    </button>
+                    <button class="btn btn-secondary btn-block" onclick="nextQuizStep(1)">
+                      Re-calibrar mis respuestas
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div> <!-- Cierre de #quizFormWrapper -->
+
+      </div>
+    </div>
+  </section>
+
+    <!-- PLANES DE SUSCRIPCIÓN -->
+    <section class="section-padding bg-surface" id="planes">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-tag">SUSCRIPCIÓN FLEXIBLE</span>
+          <h2 class="section-title">Elige el plan para tu ritmo de café</h2>
+          <p class="section-subtitle">
+            Sin plazos forzosos. Pausa, cambia de plan o cancela en cualquier momento con un clic.
+            Cada entrega incluye cápsulas calibradas por tu historial sensorial.
+          </p>
+        </div>
+
+        <div class="pricing-grid">
+          <!-- Plan 1 -->
+          <div class="pricing-card">
+            <div class="plan-header">
+              <span class="plan-badge">PRUEBA & DESCUBRE</span>
+              <h3 class="plan-name">Descubre</h3>
+              <p class="plan-desc">Ideal para quienes toman café los fines de semana o quieren validar el servicio.</p>
+              <div class="plan-price">
+                <span class="currency">$</span><span class="amount">220</span><span class="period">/mes MXN</span>
+              </div>
+              <span class="price-per-unit">$22.00 por cápsula personalizada</span>
+            </div>
+            <ul class="plan-features">
+              <li>✔️ <strong>10 cápsulas</strong> recomendadas por IA</li>
+              <li>✔️ Café mexicano tostado fresco (&lt;30 días)</li>
+              <li>✔️ Compatibles con sistema Nespresso® Original</li>
+              <li>✔️ Envío con guía rastreable en Querétaro</li>
+              <li>✔️ Calificación en línea para afinar la caja 2</li>
+            </ul>
+            <button class="btn btn-outline btn-block" onclick="openCheckoutModal('descubre', 'Plan Descubre (10 cápsulas) - $220')">
+              Elegir Plan Descubre
+            </button>
+          </div>
+
+          <!-- Plan 2: Más Popular -->
+          <div class="pricing-card popular-card">
+            <div class="popular-ribbon">MÁS POPULAR</div>
+            <div class="plan-header">
+              <span class="plan-badge accent-badge">EQUILIBRIO PERFECTO</span>
+              <h3 class="plan-name">Personal</h3>
+              <p class="plan-desc">Para el consumidor diario que disfruta de 1 taza al despertar o en la oficina.</p>
+              <div class="plan-price">
+                <span class="currency">$</span><span class="amount">440</span><span class="period">/mes MXN</span>
+              </div>
+              <span class="price-per-unit">$22.00 por cápsula personalizada</span>
+            </div>
+            <ul class="plan-features">
+              <li>✔️ <strong>20 cápsulas</strong> (selección de 3 a 4 microlotes)</li>
+              <li>✔️ Algoritmo de aprendizaje continuo activo</li>
+              <li>✔️ 2 cápsulas de "descubrimiento guiado"</li>
+              <li>✔️ Bolsa especial para reciclaje de aluminio</li>
+              <li>✔️ Soporte preferente por WhatsApp</li>
+            </ul>
+            <button class="btn btn-primary btn-block glow-effect" onclick="openCheckoutModal('personal', 'Plan Personal (20 cápsulas) - $440')">
+              Elegir Plan Personal
+            </button>
+          </div>
+
+          <!-- Plan 3 -->
+          <div class="pricing-card">
+            <div class="plan-header">
+              <span class="plan-badge">INTENSIVO & PAREJAS</span>
+              <h3 class="plan-name">Coffee Lover</h3>
+              <p class="plan-desc">Para hogares cafeteros, home-office intensivo o amantes del café sin límites.</p>
+              <div class="plan-price">
+                <span class="currency">$</span><span class="amount">660</span><span class="period">/mes MXN</span>
+              </div>
+              <span class="price-per-unit">$22.00 por cápsula personalizada</span>
+            </div>
+            <ul class="plan-features">
+              <li>✔️ <strong>30 cápsulas</strong> al mes (1 taza diaria completa)</li>
+              <li>✔️ Máxima variedad: perfiles matutinos y vespertinos</li>
+              <li>✔️ Acceso anticipado a microlotes de edición limitada</li>
+              <li>✔️ Envíos prioritarios consolidables por zona</li>
+              <li>✔️ Posibilidad de pausar cuando salgas de viaje</li>
+            </ul>
+            <button class="btn btn-outline btn-block" onclick="openCheckoutModal('coffeelover', 'Plan Coffee Lover (30 cápsulas) - $660')">
+              Elegir Plan Coffee Lover
+            </button>
+          </div>
+        </div>
+
+        <div class="transparency-note">
+          <p>💡 <em>¿Por qué $22 por cápsula frente a los $16-$20 del supermercado?</em> Porque cada lote es café de especialidad de tostadores independientes mexicanos, empacado bajo demanda en Querétaro con fecha de tueste real y seleccionado con un algoritmo que evita que desperdicies dinero en café que no te gusta.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SIMULADOR INTERACTIVO: CALIFICAR CÁPSULAS Y APRENDIZAJE DE IA (El loop de retención) -->
+    <section class="section-padding" id="simulador-ia">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-tag">EXPERIENCIA REAL DEL SUSCRIPTOR</span>
+          <h2 class="section-title">El Motor de Aprendizaje: Califica tu caja</h2>
+          <p class="section-subtitle">
+            Prueba cómo la IA recalcula tus gustos. Haz clic en las estrellas de cada variedad para simular el ciclo 
+            <strong>Probar → Calificar → Aprender</strong>.
+          </p>
+        </div>
+
+        <div class="feedback-simulator-wrapper">
+          <div class="simulator-header-bar">
+            <div>
+              <h3>Caja Actual: Edición Querétaro #1</h3>
+              <span class="status-indicator live">● Suscripción Activa</span>
+            </div>
+            <div class="accuracy-tracker">
+              <span>Afinidad del Algoritmo:</span>
+              <div class="gauge-pill" id="liveAffinDisplay">78% (Caja 1)</div>
+            </div>
+          </div>
+
+          <div class="capsules-rating-grid" id="capsulesRatingGrid">
+            <!-- Variedad 1 -->
+            <div class="rate-card" data-id="1" data-base-int="8" data-base-acid="3">
+              <div class="rate-capsule-badge" style="background: #5d4037;"></div>
+              <div class="rate-info">
+                <h4>Oaxaca Pluma Hidalgo (Tueste Medio-Oscuro)</h4>
+                <p>Notas a chocolate amargo, frutos secos y avellana.</p>
+                <div class="stars-picker" data-id="1">
+                  <span class="star" onclick="rateCapsule(1, 1)">★</span>
+                  <span class="star" onclick="rateCapsule(1, 2)">★</span>
+                  <span class="star" onclick="rateCapsule(1, 3)">★</span>
+                  <span class="star" onclick="rateCapsule(1, 4)">★</span>
+                  <span class="star active" onclick="rateCapsule(1, 5)">★</span>
+                </div>
+                <div class="taste-feedback-tags">
+                  <button type="button" class="micro-tag active" onclick="toggleMicroTag(this)">Intensidad perfecta</button>
+                  <button type="button" class="micro-tag" onclick="toggleMicroTag(this)">Quiero más amargor</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Variedad 2 -->
+            <div class="rate-card" data-id="2" data-base-int="6" data-base-acid="7">
+              <div class="rate-capsule-badge" style="background: #bf360c;"></div>
+              <div class="rate-info">
+                <h4>Veracruz Huatusco (Lavado de Altura)</h4>
+                <p>Notas cítricas a mandarina brillante y miel de azahar.</p>
+                <div class="stars-picker" data-id="2">
+                  <span class="star" onclick="rateCapsule(2, 1)">★</span>
+                  <span class="star" onclick="rateCapsule(2, 2)">★</span>
+                  <span class="star active" onclick="rateCapsule(2, 3)">★</span>
+                  <span class="star" onclick="rateCapsule(2, 4)">★</span>
+                  <span class="star" onclick="rateCapsule(2, 5)">★</span>
+                </div>
+                <div class="taste-feedback-tags">
+                  <button type="button" class="micro-tag active" onclick="toggleMicroTag(this)">Algo ácido para mi gusto</button>
+                  <button type="button" class="micro-tag" onclick="toggleMicroTag(this)">Agradable aroma</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Variedad 3 -->
+            <div class="rate-card" data-id="3" data-base-int="7" data-base-acid="4">
+              <div class="rate-capsule-badge" style="background: #3e2723;"></div>
+              <div class="rate-info">
+                <h4>Chiapas Tapachula (Tueste Especial Melcocha)</h4>
+                <p>Notas a caramelo espeso, vainilla y nuez moscada.</p>
+                <div class="stars-picker" data-id="3">
+                  <span class="star" onclick="rateCapsule(3, 1)">★</span>
+                  <span class="star" onclick="rateCapsule(3, 2)">★</span>
+                  <span class="star" onclick="rateCapsule(3, 3)">★</span>
+                  <span class="star active" onclick="rateCapsule(3, 4)">★</span>
+                  <span class="star" onclick="rateCapsule(3, 5)">★</span>
+                </div>
+                <div class="taste-feedback-tags">
+                  <button type="button" class="micro-tag active" onclick="toggleMicroTag(this)">Me encantó con leche</button>
+                  <button type="button" class="micro-tag" onclick="toggleMicroTag(this)">Repetir en caja 2</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="ai-learning-terminal">
+            <div class="terminal-header">
+              <span class="term-dot red"></span>
+              <span class="term-dot yellow"></span>
+              <span class="term-dot green"></span>
+              <span class="term-title">Log del Algoritmo de Aprendizaje Continuo (Café IA Kernel v2.4)</span>
+            </div>
+            <div class="terminal-body" id="algorithmLogText">
+              > [SISTEMA] Leyendo ponderación de calificaciones recibidas...<br>
+              > [APRENDIZAJE] Oaxaca recibió 5 estrellas → Ponderación de tuestes medios-oscuros incrementada en +34%.<br>
+              > [APRENDIZAJE] Veracruz recibió 3 estrellas con nota "demasiado ácido" → Filtro de acidez disminuido a máx 4.5/10.<br>
+              > [PROYECCIÓN CAJA #2] La afinación estimada asciende al 96.2%. Reemplazando microlotes cítricos por Chiapas Ambarino.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FORMULARIO DE ENCUESTA DE CAMPO: ANEXO B (Herramienta de recolección de datos reales) -->
+    <section class="section-padding bg-surface" id="encuesta-campo">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-tag">TRABAJO DE CAMPO • ANEXO B DEL PROYECTO</span>
+          <h2 class="section-title">Instrumento de Encuesta de Mercado</h2>
+          <p class="section-subtitle">
+            Formulario oficial de 14 preguntas para encuestar a los <strong>50 consumidores de 20 a 34 años en Querétaro</strong>. 
+            Las respuestas se guardan en tu navegador en tiempo real y puedes descargarlas en CSV para tu reporte académico.
+          </p>
+        </div>
+
+        <div class="survey-tool-card">
+          <div class="survey-meta-bar">
+            <div>
+              <strong>Objetivo de muestra:</strong> 50 encuestas en Santiago de Querétaro
+            </div>
+            <div class="survey-actions-top">
+              <span class="counter-badge" id="surveyCounterDisplay">0 respuestas registradas</span>
+              <button class="btn btn-sm btn-outline" onclick="exportSurveyDataCSV()">Descargar CSV / Excel</button>
+              <button class="btn btn-sm btn-danger" onclick="resetSurveyData()">Limpiar Datos</button>
+            </div>
+          </div>
+
+          <!-- Aviso de Autenticación Obligatoria para Guardar Encuesta -->
+          <div class="survey-auth-notice" id="surveyAuthNotice">
+            <!-- Renderizado dinámicamente por JS según estado de sesión -->
+          </div>
+
+          <form id="fieldSurveyForm" onsubmit="handleSurveySubmit(event)">
+            <div class="survey-questions-grid">
+
+              <!-- Q1 -->
+              <div class="survey-field">
+                <label class="q-label">1. ¿Cuántos años tienes y vives en Santiago de Querétaro? <span class="req">*</span></label>
+                <div class="form-row-2">
+                  <select name="q1_age" required class="form-control">
+                    <option value="">Rango de edad...</option>
+                    <option value="menos_20">Menos de 20 años</option>
+                    <option value="20_24">20 a 24 años (Segmento objetivo)</option>
+                    <option value="25_29">25 a 29 años (Segmento objetivo)</option>
+                    <option value="30_34">30 a 34 años (Segmento objetivo)</option>
+                    <option value="35_mas">35 años o más</option>
+                  </select>
+                  <select name="q1_residence" required class="form-control">
+                    <option value="">¿Vives en Querétaro?</option>
+                    <option value="si">Sí, resido en Querétaro o Zona Metropolitana</option>
+                    <option value="no">No resido en Querétaro</option>
+                  </select>
+                </div>
+              </div>
+
+              <!-- Q2 & Q3 -->
+              <div class="survey-field">
+                <label class="q-label">2. ¿Consumes café habitualmente? <span class="req">*</span></label>
+                <div class="radio-inline-group">
+                  <label><input type="radio" name="q2_drinks_coffee" value="si" required checked> Sí</label>
+                  <label><input type="radio" name="q2_drinks_coffee" value="no"> No</label>
+                </div>
+              </div>
+
+              <div class="survey-field">
+                <label class="q-label">3. ¿Cuántas tazas consumes al día?</label>
+                <select name="q3_cups_per_day" class="form-control">
+                  <option value="0">0 tazas</option>
+                  <option value="1" selected>1 taza al día</option>
+                  <option value="2">2 tazas al día</option>
+                  <option value="3_mas">3 o más tazas al día</option>
+                </select>
+              </div>
+
+              <!-- Q4 & Q5 -->
+              <div class="survey-field">
+                <label class="q-label">4. ¿Dónde consumes café con más frecuencia?</label>
+                <select name="q4_location" class="form-control">
+                  <option value="casa" selected>En casa</option>
+                  <option value="trabajo_escuela">En el trabajo o universidad</option>
+                  <option value="cafeteria">En cafeterías fuera de casa</option>
+                </select>
+              </div>
+
+              <div class="survey-field">
+                <label class="q-label">5. ¿Has utilizado cápsulas de café? (Validación del 10% de adopción) <span class="req">*</span></label>
+                <div class="radio-inline-group">
+                  <label><input type="radio" name="q5_used_capsules" value="si" required checked> Sí, las he probado o uso</label>
+                  <label><input type="radio" name="q5_used_capsules" value="no"> No las he utilizado</label>
+                </div>
+              </div>
+
+              <!-- Q6 & Q7 -->
+              <div class="survey-field">
+                <label class="q-label">6. ¿Tienes cafetera de cápsulas? ¿De qué tipo?</label>
+                <select name="q6_machine" class="form-control">
+                  <option value="nespresso">Nespresso® (Original / compatible)</option>
+                  <option value="dolce_gusto">Dolce Gusto®</option>
+                  <option value="otra">Otra marca de cápsulas</option>
+                  <option value="ninguna">No tengo cafetera de cápsulas actualmente</option>
+                </select>
+              </div>
+
+              <div class="survey-field">
+                <label class="q-label">7. ¿Cuánto estimas que gastas al mes en café?</label>
+                <select name="q7_spend" class="form-control">
+                  <option value="menos_200">Menos de $200 MXN</option>
+                  <option value="200_400" selected>Entre $200 y $400 MXN</option>
+                  <option value="401_600">Entre $401 y $600 MXN</option>
+                  <option value="mas_600">Más de $600 MXN</option>
+                </select>
+              </div>
+
+              <!-- Q8 & Q9 -->
+              <div class="survey-field">
+                <label class="q-label">8. Cuando compras café, ¿cuál es tu mayor dificultad?</label>
+                <select name="q8_problem" class="form-control">
+                  <option value="elegir_variedad" selected>Elegir entre tantas variedades sin saber cómo sabrá</option>
+                  <option value="que_no_guste">Comprar una caja entera y que luego no me guste</option>
+                  <option value="precio">Precios excesivos en marcas importadas</option>
+                  <option value="otro">Falta de tiempo para buscar café bueno</option>
+                </select>
+              </div>
+
+              <div class="survey-field">
+                <label class="q-label">9. ¿Te gustaría recibir cápsulas seleccionadas según tus gustos personales? (1: Nada, 5: Mucho)</label>
+                <div class="scale-selector">
+                  <label><input type="radio" name="q9_interest" value="1"> 1</label>
+                  <label><input type="radio" name="q9_interest" value="2"> 2</label>
+                  <label><input type="radio" name="q9_interest" value="3"> 3</label>
+                  <label><input type="radio" name="q9_interest" value="4"> 4</label>
+                  <label><input type="radio" name="q9_interest" value="5" checked> 5 ⭐</label>
+                </div>
+              </div>
+
+              <!-- Q10 & Q11 -->
+              <div class="survey-field">
+                <label class="q-label">10. ¿Te interesaría que una IA aprendiera tus preferencias a partir de tus notas?</label>
+                <div class="scale-selector">
+                  <label><input type="radio" name="q10_ai_acceptance" value="1"> 1</label>
+                  <label><input type="radio" name="q10_ai_acceptance" value="2"> 2</label>
+                  <label><input type="radio" name="q10_ai_acceptance" value="3"> 3</label>
+                  <label><input type="radio" name="q10_ai_acceptance" value="4"> 4</label>
+                  <label><input type="radio" name="q10_ai_acceptance" value="5" checked> 5 🤖</label>
+                </div>
+              </div>
+
+              <div class="survey-field">
+                <label class="q-label">11. ¿Qué tanto te preocuparía compartir tus preferencias de café en una app? (1: Nada, 5: Mucho)</label>
+                <div class="scale-selector">
+                  <label><input type="radio" name="q11_privacy" value="1" checked> 1 (Nada)</label>
+                  <label><input type="radio" name="q11_privacy" value="2"> 2</label>
+                  <label><input type="radio" name="q11_privacy" value="3"> 3</label>
+                  <label><input type="radio" name="q11_privacy" value="4"> 4</label>
+                  <label><input type="radio" name="q11_privacy" value="5"> 5 (Mucho)</label>
+                </div>
+              </div>
+
+              <!-- Q12, Q13, Q14 -->
+              <div class="survey-field">
+                <label class="q-label">12. ¿Pagarías una suscripción mensual con entrega a tu casa? <span class="req">*</span></label>
+                <div class="radio-inline-group">
+                  <label><input type="radio" name="q12_subscription" value="si" required checked> Sí</label>
+                  <label><input type="radio" name="q12_subscription" value="tal_vez"> Tal vez</label>
+                  <label><input type="radio" name="q12_subscription" value="no"> No</label>
+                </div>
+              </div>
+
+              <div class="survey-field">
+                <label class="q-label">13. ¿Cuánto pagarías por una caja de 10 cápsulas personalizadas?</label>
+                <select name="q13_willingness_to_pay" class="form-control">
+                  <option value="menos_160">Menos de $160 MXN</option>
+                  <option value="160_200">Entre $160 y $200 MXN (Precio Nespresso)</option>
+                  <option value="201_240" selected>Entre $201 y $240 MXN (Supuesto $220 Café IA)</option>
+                  <option value="mas_240">Más de $240 MXN</option>
+                </select>
+              </div>
+
+              <div class="survey-field">
+                <label class="q-label">14. ¿Qué formato de plan preferirías?</label>
+                <select name="q14_preferred_plan" class="form-control">
+                  <option value="10_capsulas" selected>10 cápsulas / mes (Descubre)</option>
+                  <option value="20_capsulas">20 cápsulas / mes (Personal)</option>
+                  <option value="30_capsulas">30 cápsulas / mes (Coffee Lover)</option>
+                </select>
+              </div>
+
+            </div>
+
+            <div class="survey-submit-bar">
+              <button type="submit" class="btn btn-primary btn-lg glow-effect">Guardar Respuesta de Encuesta</button>
+              <span id="surveyMsg" class="survey-saved-alert hidden">✅ Respuesta guardada exitosamente.</span>
+            </div>
+          </form>
+
+          <!-- Tabla de Resumen en Tiempo Real para el reporte -->
+          <div class="survey-summary-panel">
+            <h4>📊 Métricas Clave de Encuesta (Calculadas en Vivo)</h4>
+            <div class="metrics-row">
+              <div class="metric-box">
+                <span class="m-val" id="metricTotal">0</span>
+                <span class="m-label">Total Encuestados</span>
+              </div>
+              <div class="metric-box">
+                <span class="m-val" id="metricAdoption">0%</span>
+                <span class="m-label">Adopción de Cápsulas (Meta: 10%)</span>
+              </div>
+              <div class="metric-box">
+                <span class="m-val" id="metricIntention">0%</span>
+                <span class="m-label">Intención Suscripción ("Sí")</span>
+              </div>
+              <div class="metric-box">
+                <span class="m-val" id="metricTargetPrice">0%</span>
+                <span class="m-label">Acepta Precio $201-$240 MXN</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- FILOSOFÍA Y SUSTENTABILIDAD -->
+    <section class="section-padding" id="filosofia">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-tag">FILOSOFÍA ORGANIZACIONAL</span>
+          <h2 class="section-title">Nuestra Misión, Visión y Compromiso</h2>
+          <p class="section-subtitle">
+            Un proyecto integrador que une tecnología predictiva, logística sustentable e impulso a productores mexicanos.
+          </p>
+        </div>
+
+        <div class="philosophy-grid">
+          <div class="philo-card">
+            <div class="philo-icon">🎯</div>
+            <h3>Misión</h3>
+            <p>Ayudar a los amantes del café de Querétaro y el Bajío a descubrir su café ideal mediante una selección de cápsulas que aprende de sus gustos, ofrecida de forma práctica, transparente y de calidad.</p>
+          </div>
+          <div class="philo-card">
+            <div class="philo-icon">🔭</div>
+            <h3>Visión</h3>
+            <p>Ser en 5 años la plataforma de café personalizado de referencia en el Bajío, reconocida por la precisión de sus recomendaciones, la calidad del café mexicano y la experiencia de su suscripción.</p>
+          </div>
+          <div class="philo-card">
+            <div class="philo-icon">🌱</div>
+            <h3>Valores Fundamentales</h3>
+            <ul class="philo-list">
+              <li><strong>Personalización:</strong> Cada cliente es distinto y su caja también.</li>
+              <li><strong>Calidad y Frescura:</strong> &lt;30 días desde el tueste.</li>
+              <li><strong>Transparencia:</strong> Protección total de datos conforme a la ley mexicana 2025/2026.</li>
+              <li><strong>Sustentabilidad:</strong> Programa de recolección de cápsulas de aluminio.</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Logística y Entorno -->
+        <div class="logistics-infobox">
+          <div class="logistics-col">
+            <h4>🚚 Red Logística en Santiago de Querétaro</h4>
+            <p>Operamos con un modelo ligero y eficiente: almacenamiento controlado (&lt;30 días de rotación PEPS), consolidación de envíos en zona metropolitana y reparto con paquetería rastreable dentro de una ventana garantizada de 72 horas.</p>
+          </div>
+          <div class="logistics-col">
+            <h4>🔒 Privacidad y Confianza Digital</h4>
+            <p>Cumplimiento estricto de la <em>Ley Federal de Protección de Datos Personales en Posesión de los Particulares (DOF 2025/2026)</em>. Tus respuestas sensoriales sólo se usan para afinar el algoritmo.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-col brand-col">
+        <div class="brand-logo">
+          <span class="logo-title">CAFÉ <span class="accent-ai">IA</span></span>
+        </div>
+        <p>“La cápsula perfecta para ti” — Proyecto Integrador de Filosofía Empresarial, Entorno Logístico y Redes de Suministro.</p>
+        <span class="location-tag">📍 Santiago de Querétaro, Qro. — México</span>
+      </div>
+      <div class="footer-col">
+        <h5>Navegación</h5>
+        <ul>
+          <li><a href="#como-funciona">¿Cómo Funciona?</a></li>
+          <li><a href="#huella-quiz">Huella Cafetera IA</a></li>
+          <li><a href="#planes">Planes de Suscripción</a></li>
+          <li><a href="#simulador-ia">Simulador de Aprendizaje</a></li>
+          <li><a href="#encuesta-campo">Encuesta de Mercado (Anexo B)</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Normatividad & Legal</h5>
+        <ul>
+          <li><a href="javascript:void(0)" onclick="openPrivacyModal()">Aviso de Privacidad (DOF 2025)</a></li>
+          <li><a href="javascript:void(0)" onclick="openTermsModal()">Términos de Servicio</a></li>
+          <li><span>Cumplimiento NOM-051 & NOM-251</span></li>
+          <li><span>Reciclaje de Aluminio</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom text-center">
+      <div class="container">
+        <p>© 2026 Café IA. Desarrollado para validación de mercado y entorno logístico en Querétaro.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- MODAL: LOGIN / REGISTRO (JS Interactivo) -->
+  <div class="modal-backdrop hidden" id="loginModal">
+    <div class="modal-dialog">
+      <button class="modal-close" onclick="closeLoginModal()">&times;</button>
+      <div class="modal-header">
+        <div class="modal-logo"><strong>CAFÉ IA</strong></div>
+        <h3 id="modalAuthTitle">Ingreso a tu Cuenta</h3>
+        <p id="modalAuthSubtitle">Gestiona tu suscripción y consulta tu perfil sensorial.</p>
+      </div>
+      <form id="authForm" onsubmit="handleAuthSubmit(event)">
+        <div class="form-group" id="nameGroup" style="display: none;">
+          <label for="authName">Nombre Completo</label>
+          <input type="text" id="authName" class="form-control" placeholder="Ej. Mariana González">
+        </div>
+        <div class="form-group">
+          <label for="authEmail">Correo Electrónico</label>
+          <input type="email" id="authEmail" required class="form-control" placeholder="tu@correo.com">
+        </div>
+        <div class="form-group">
+          <label for="authPassword">Contraseña</label>
+          <input type="password" id="authPassword" required class="form-control" placeholder="••••••••">
+        </div>
+        <button type="submit" class="btn btn-primary btn-block glow-effect" id="btnAuthSubmit">Entrar</button>
+        <div class="auth-toggle-note">
+          <span id="authToggleText">¿No tienes cuenta aún?</span>
+          <a href="javascript:void(0)" id="authToggleLink" onclick="toggleAuthMode()">Regístrate aquí</a>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- MODAL: CHECKOUT / PEDIDO SIMULADO -->
+  <div class="modal-backdrop hidden" id="checkoutModal">
+    <div class="modal-dialog modal-lg">
+      <button class="modal-close" onclick="closeCheckoutModal()">&times;</button>
+      <div class="modal-header">
+        <span class="plan-badge">CONFIRMACIÓN DE SUSCRIPCIÓN</span>
+        <h3 id="checkoutPlanTitle">Plan Personal</h3>
+        <p>Tu caja personalizada llegará a tu domicilio en Querétaro con frescura garantizada.</p>
+      </div>
+
+      <form id="checkoutForm" onsubmit="handleCheckoutSubmit(event)">
+        <div class="checkout-grid-form">
+          <div class="checkout-col">
+            <h4>1. Datos de Entrega en Querétaro</h4>
+            <div class="form-group">
+              <label for="shipName">Nombre de quien recibe:</label>
+              <input type="text" id="shipName" required class="form-control" placeholder="Ej. Carlos Mendoza">
+            </div>
+            <div class="form-group">
+              <label for="shipStreet">Calle y Número:</label>
+              <input type="text" id="shipStreet" required class="form-control" placeholder="Av. Constituyentes 123, Depto 4B">
+            </div>
+            <div class="form-row-2">
+              <div class="form-group">
+                <label for="shipColonia">Colonia / Fraccionamiento:</label>
+                <input type="text" id="shipColonia" required class="form-control" placeholder="Juriquilla / Álamos / Centro">
+              </div>
+              <div class="form-group">
+                <label for="shipPostal">Código Postal:</label>
+                <input type="text" id="shipPostal" required class="form-control" placeholder="76000" maxlength="5">
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="shipPhone">Teléfono de contacto / WhatsApp:</label>
+              <input type="tel" id="shipPhone" required class="form-control" placeholder="442 123 4567">
+            </div>
+          </div>
+
+          <div class="checkout-col">
+            <h4>2. Resumen del Pedido</h4>
+            <div class="order-summary-box">
+              <div class="summary-line">
+                <span id="summaryPlanLabel">Suscripción</span>
+                <strong id="summaryPlanCost">$440.00 MXN</strong>
+              </div>
+              <div class="summary-line">
+                <span>Envío en Querétaro (consolidado)</span>
+                <strong class="text-success">¡GRATIS en tu 1ª caja!</strong>
+              </div>
+              <div class="summary-line">
+                <span>Kit de reciclaje de cápsulas</span>
+                <span class="text-success">Incluido</span>
+              </div>
+              <div class="summary-divider"></div>
+              <div class="summary-total-line">
+                <span>Total a cobrar hoy:</span>
+                <strong class="total-price" id="summaryTotalCost">$440.00 MXN</strong>
+              </div>
+            </div>
+
+            <div class="form-group" style="margin-top: 15px;">
+              <label for="cardNum">Tarjeta de Crédito o Débito (Simulador seguro):</label>
+              <input type="text" id="cardNum" class="form-control" placeholder="4242 •••• •••• 4242" value="4152 3134 5678 9012" required>
+            </div>
+            <div class="form-row-2">
+              <input type="text" class="form-control" placeholder="MM/AA" value="12/28" required>
+              <input type="text" class="form-control" placeholder="CVV" value="842" required maxlength="4">
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-block glow-effect" style="margin-top: 18px;">
+              Confirmar Suscripción y Ordenar
+            </button>
+            <p class="micro-legal">Cobro recurrente mensual automático. Puedes pausar o cancelar en cualquier momento sin penalizaciones.</p>
+          </div>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- MODAL: ÉXITO DE ORDEN -->
+  <div class="modal-backdrop hidden" id="orderSuccessModal">
+    <div class="modal-dialog text-center">
+      <button class="modal-close" onclick="closeOrderSuccessModal()">&times;</button>
+      <div class="success-icon-badge">🎉</div>
+      <h3>¡Tu caja Café IA está en camino!</h3>
+      <p id="successOrderTrackingMsg">Hemos recibido tu suscripción. Tu orden <strong>#QRO-2026-892</strong> ha sido enviada al taller de empaque en Santiago de Querétaro.</p>
+      
+      <div class="tracking-stepper">
+        <div class="t-step completed">
+          <span class="t-icon">✅</span>
+          <span>Perfil IA Calibrado</span>
+        </div>
+        <div class="t-step active">
+          <span class="t-icon">📦</span>
+          <span>Armado & Control Calidad</span>
+        </div>
+        <div class="t-step">
+          <span class="t-icon">🚚</span>
+          <span>Reparto Querétaro (72 hrs)</span>
+        </div>
+      </div>
+
+      <div style="margin-top: 25px;">
+        <button class="btn btn-primary" onclick="closeOrderSuccessModal()">Ir a calificar mi café</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL: AVISO DE PRIVACIDAD -->
+  <div class="modal-backdrop hidden" id="privacyModal">
+    <div class="modal-dialog modal-lg">
+      <button class="modal-close" onclick="closePrivacyModal()">&times;</button>
+      <div class="modal-header">
+        <div class="modal-logo"><strong>CAFÉ IA</strong></div>
+        <h3>Aviso de Privacidad Integral</h3>
+        <p>Santiago de Querétaro, México (Conforme a la Ley DOF 2025)</p>
+      </div>
+      <div class="legal-text-scroll">
+        <p>En cumplimiento con la <em>Ley Federal de Protección de Datos Personales en Posesión de los Particulares</em> y bajo la supervisión de la Secretaría Anticorrupción y Buen Gobierno, Café IA hace de su conocimiento que los datos personales recabados (preferencias de sabor, frecuencia de consumo, correo y domicilio) serán utilizados exclusivamente para:</p>
+        <ul>
+          <li>Calibrar y entrenar el algoritmo de recomendación personalizada de café.</li>
+          <li>Procesar el cobro recurrente de la suscripción y coordinar el envío de paquetería en Querétaro y el Bajío.</li>
+          <li>Medir la satisfacción del servicio y el reciclaje de las cápsulas usadas.</li>
+        </ul>
+        <p><strong>No solicitamos datos sensibles</strong> (como religión, salud u origen étnico). Usted puede ejercer en todo momento sus derechos ARCO (Acceso, Rectificación, Cancelación y Oposición) a través de nuestro canal digital de soporte.</p>
+      </div>
+      <div class="modal-footer-btn">
+        <button class="btn btn-secondary" onclick="closePrivacyModal()">Entendido</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL: TÉRMINOS DE SERVICIO (100% Responsivo) -->
+  <div class="modal-backdrop hidden" id="termsModal">
+    <div class="modal-dialog modal-lg">
+      <button class="modal-close" onclick="closeTermsModal()">&times;</button>
+      <div class="modal-header">
+        <div class="modal-logo"><strong>CAFÉ IA</strong></div>
+        <h3>Términos y Condiciones del Servicio</h3>
+        <p>Suscripción de cápsulas de especialidad y logística regional Querétaro.</p>
+      </div>
+      <div class="legal-text-scroll">
+        <p><strong>1. Modelo del Servicio:</strong> Café IA ofrece un modelo de suscripción mensual flexible de cápsulas de café mexicano de especialidad, formuladas y calibradas con inteligencia artificial según tu perfil sensorial.</p>
+        <p><strong>2. Flexibilidad Total sin Plazos Forzosos:</strong> Puedes pausar, cambiar de plan, modificar tu fecha de entrega o cancelar tu suscripción en cualquier momento con un solo clic desde tu panel de usuario sin penalización alguna.</p>
+        <p><strong>3. Garantía de Frescura Artesanal:</strong> Garantizamos que el café en tus cápsulas fue tostado artesanalmente en un lapso menor a 30 días previos al empaque hermético con nitrógeno.</p>
+        <p><strong>4. Cobertura y Logística en el Bajío:</strong> Los envíos consolidados cubren Santiago de Querétaro, Juriquilla, El Marqués, Corregidora, San Juan del Río y Corredor Bajío en un tiempo estimado de 48 a 72 horas hábiles.</p>
+        <p><strong>5. Economía Circular y Reciclaje:</strong> En cada entrega incluimos una bolsa de retorno para tus cápsulas de aluminio usadas, recolectadas en la siguiente entrega para su reciclaje en Querétaro.</p>
+      </div>
+      <div class="modal-footer-btn">
+        <button class="btn btn-secondary" onclick="closeTermsModal()">Aceptar y Cerrar</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
