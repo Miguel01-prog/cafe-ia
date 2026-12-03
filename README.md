@@ -6,7 +6,7 @@ Esta aplicación web es el prototipo interactivo funcional y la plataforma está
 
 ---
 
-## 🚀 Características Implementadas
+##  Características Implementadas
 
 1. **Huella Sensorial IA (Prototipo 1 & 2)**:
    - Cuestionario de 5 pasos interactivos con calibración sensorial (Intensidad 1 a 10, estilo de preparación, selección de hasta 3 notas aromáticas mexicanas, nivel de acidez y momento del día).
@@ -34,25 +34,6 @@ Esta aplicación web es el prototipo interactivo funcional y la plataforma está
 6. **Cumplimiento Normativo y Filosofía**:
    - Aviso de Privacidad integral conforme a la nueva Ley de Protección de Datos Personales (DOF 2025/2026) y supervisión de la Secretaría Anticorrupción y Buen Gobierno.
    - Mapeo de la red logística en Querétaro y compromiso con el café de especialidad mexicano.
-
----
-
-## 💻 ¿Cómo abrir y usar el proyecto?
-
-### Opción 1: Abrir directamente en el navegador
-Basta con hacer doble clic en `index.html` o abrirlo desde cualquier navegador moderno (Chrome, Edge, Firefox, Safari).
-
-### Opción 2: Usar un servidor local ligero
-Si tienes Python o Node.js instalado:
-
-```bash
-# Con Python
-python -m http.server 8080
-
-# Con Node (npx)
-npx serve .
-```
-Luego abre `http://localhost:8080` en tu navegador.
 
 ---
 
